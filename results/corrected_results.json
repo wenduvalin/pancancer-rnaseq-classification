@@ -1,0 +1,126 @@
+{
+  "dataset_shape": [
+    801,
+    20531
+  ],
+  "classes": [
+    "BRCA",
+    "COAD",
+    "KIRC",
+    "LUAD",
+    "PRAD"
+  ],
+  "class_distribution": {
+    "BRCA": 300,
+    "KIRC": 146,
+    "LUAD": 141,
+    "PRAD": 136,
+    "COAD": 78
+  },
+  "best_k_features": 300,
+  "cv_accuracy_for_best_k": 0.9982142857142857,
+  "n_components_final": 75,
+  "classification_results": {
+    "LR-L1 (Lasso)": {
+      "cv_mean": 0.9982142857142857,
+      "cv_std": 0.005357142857142872,
+      "test_acc": 0.991701244813278,
+      "test_f1_macro": 0.99292414902171,
+      "test_auc_ovr": 1.0,
+      "time_s": 5.146624803543091
+    },
+    "LR-L2 (Ridge)": {
+      "cv_mean": 0.9982142857142857,
+      "cv_std": 0.005357142857142872,
+      "test_acc": 0.991701244813278,
+      "test_f1_macro": 0.9930937086732683,
+      "test_auc_ovr": 0.9999760708303421,
+      "time_s": 0.0793294906616211
+    },
+    "Naive Bayes": {
+      "cv_mean": 0.9928571428571429,
+      "cv_std": 0.008748177652797088,
+      "test_acc": 0.991701244813278,
+      "test_f1_macro": 0.9887946674856535,
+      "test_auc_ovr": 0.9999760708303421,
+      "time_s": 0.028496980667114258
+    },
+    "SVM (RBF)": {
+      "cv_mean": 0.9982142857142857,
+      "cv_std": 0.005357142857142872,
+      "test_acc": 0.991701244813278,
+      "test_f1_macro": 0.9930937086732683,
+      "test_auc_ovr": 0.9999760708303421,
+      "time_s": 0.21550393104553223
+    },
+    "MLP": {
+      "cv_mean": 0.9839285714285715,
+      "cv_std": 0.018643404480197415,
+      "test_acc": 0.991701244813278,
+      "test_f1_macro": 0.99292414902171,
+      "test_auc_ovr": 0.9998324958123952,
+      "time_s": 0.63197922706604
+    },
+    "Random Forest": {
+      "cv_mean": 0.9964285714285716,
+      "cv_std": 0.007142857142857162,
+      "test_acc": 0.995850622406639,
+      "test_f1_macro": 0.9933917396745933,
+      "test_auc_ovr": 0.9999760708303423,
+      "time_s": 5.381824016571045
+    }
+  },
+  "best_classifier": "Random Forest",
+  "classification_report_text": "              precision    recall  f1-score   support\n\n        BRCA       1.00      1.00      1.00        90\n        COAD       1.00      0.96      0.98        24\n        KIRC       1.00      1.00      1.00        44\n        LUAD       0.98      1.00      0.99        42\n        PRAD       1.00      1.00      1.00        41\n\n    accuracy                           1.00       241\n   macro avg       1.00      0.99      0.99       241\nweighted avg       1.00      1.00      1.00       241\n",
+  "confusion_matrix": [
+    [
+      90,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      23,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      44,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      42,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      41
+    ]
+  ],
+  "clustering_results_on_test": {
+    "KMeans": {
+      "ARI": 0.9627135038206043,
+      "silhouette": 0.5373731626636927
+    },
+    "GMM": {
+      "ARI": 0.9627135038206043,
+      "silhouette": 0.5373731626636927
+    },
+    "HCA": {
+      "ARI": 0.9675388883042139,
+      "silhouette": 0.5364728313242719
+    }
+  }
+}

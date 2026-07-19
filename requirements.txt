@@ -1,0 +1,21 @@
+# Pinned to preserve the exact scikit-learn API surface the original
+# notebook was written against:
+#   - TSNE(..., n_iter=...)                    -> deprecated in 1.3, REMOVED in 1.5
+#   - LogisticRegression(..., multi_class=...) -> deprecated in 1.5, REMOVED in 1.7
+#   - LogisticRegression(solver='liblinear') on >2 classes without an
+#     explicit multi_class param relies on the pre-1.5 'auto' default
+#     (one-vs-rest), also affected by the same deprecation.
+# Installing a newer scikit-learn will raise TypeError/ValueError on
+# unmodified notebook code -- this is a version-compatibility requirement,
+# not a bug in this refactor. See CHANGELOG.md.
+scikit-learn>=1.3.0,<1.5.0
+
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+jupyter>=1.0.0
+
+# Testing
+pytest>=8.0.0
