@@ -131,5 +131,3 @@ The tests use small synthetic datasets so they run quickly, and check that the m
 Wendy Elizabeth Guzmán Orta
 
 Data Science Engineering Student
-
-Universidad Iberoamericana
